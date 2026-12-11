@@ -125,6 +125,8 @@ mamba repoquery depends iotaa --channel conda-forge
 
 </details>
 
+
+
 About conda-forge
 =================
 
@@ -163,6 +165,7 @@ Terminology
 **conda-forge** - the place where the feedstock and smithy live and work to
                   produce the finished article (built conda distributions)
 
+
 Updating iotaa-feedstock
 ========================
 
@@ -189,3 +192,4 @@ Feedstock Maintainers
 =====================
 
 * [@maddenp](https://github.com/maddenp/)
+
